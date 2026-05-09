@@ -1,0 +1,21 @@
+# Ubuntu Server OS Project
+Name: Elshaday Ayalew (ID: BDU 1701874)
+
+Department: Faculty of Computing: Software Engineering, Bahir Dar University
+
+Project Overview
+This project is a detailed technical report on Ubuntu Server OS, an open-source Linux distribution optimized for server-side operations. The report covers the fundamental background of the OS, its advantages over desktop versions, and its practical application in modern computing environments like cloud infrastructure and virtualization.
+
+Key Features
+	-Open Source & Free: No licensing fees, allowing for cost-effective deployment at any scale.
+	-High Stability: Renowned for long-term uptime and minimal resource overhead by utilizing a command-line interface (CLI) by default. 
+	-Robust Security: Includes built-in features like AppArmor for access control and Ubuntu
+
+Installation Process
+Prepare Virtual Environment: Download and install Oracle VirtualBox. 
+Acquire OS Image: Download the Ubuntu Server ISO file.  
+VM Configuration: Create a new virtual machine, specifying RAM, hard disk allocation, and the ISO image path.  
+OS Setup: Power on the VM and follow the prompts to configure language, timezone 
+
+Conclusion
+The report concludes that Ubuntu Server's reliability and resource efficiency make it a primary choice for IT professionals managing web servers, databases, and containerized applications.
